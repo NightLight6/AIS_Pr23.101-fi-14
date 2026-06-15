@@ -1,0 +1,24 @@
+﻿ID;Фамилия;Имя;Отчество;Email;Статус;Специальность;Роль
+23;Белова;Анастасия;Викторовна;anastasia.belova@mail.com;Активен;Математика;Teacher
+21;Васильева;Юлия;Андреевна;yulia.vasileva@mail.com;Активен;Физика;Teacher
+8;Волков;Илья;Сергеевич;ilya.volkov@mail.com;Активен;Математика;Teacher
+16;Григорьев;Роман;Алексеевич;roman.grigoryev@mail.com;В отпуске;Программирование;Teacher
+18;Зайцев;Владимир;Иванович;vladimir.zaytsev@mail.com;В отпуске;Физика;Teacher
+14;Иванов;Павел;Игоревич;pavel.ivanov@mail.com;В отпуске;Математика;Teacher
+1;Иванов;Иван;Иванович;admin@mail.com;Активен;Программирование;Admin
+12;Козлов;Алексей;Викторович;aleksey.kozlov@mail.com;Активен;Физика;Teacher
+19;Крылова;Алина;Сергеевна;alina.krylova@mail.com;Активен;Программирование;Teacher
+22;Кудрявцев;Сергей;Петрович;sergey.kudryavtsev@mail.com;Активен;Программирование;Teacher
+4;Кузнецов;Андрей;Петрович;andrey.kuznetsov@mail.com;Активен;Программирование;Teacher
+11;Лебедева;Наталья;Андреевна;natalya.lebedeva@mail.com;Активен;Математика;Teacher
+17;Михайлова;Екатерина;Павловна;ekaterina.mikhailova@mail.com;В отпуске;Математика;Teacher
+7;Морозова;Ольга;Владимировна;olga.morozova@mail.com;Активен;Программирование;Teacher
+6;Новиков;Дмитрий;Александрович;dmitry.novikov@mail.com;Активен;Физика;Teacher
+20;Орлов;Никита;Владимирович;nikita.orlov@mail.com;Активен;Математика;Teacher
+13;Павлова;Марина;Юрьевна;marina.pavlova@mail.com;Активен;Программирование;Teacher
+2;Петрова;Мария;Сергеевна;teacher@mail.com;Активен;Математика;Teacher
+3;Сидоров;Алексей;Вадимович;head@mail.com;Активен;Физика;DepartmentHead
+15;Сидорова;Виктория;Сергеевна;viktoria.sidorova@mail.com;В отпуске;Физика;Teacher
+5;Смирнова;Елена;Игоревна;elena.smirnova@mail.com;Активен;Математика;Teacher
+10;Соколов;Максим;Денисович;maxim.sokolov@mail.com;Активен;Программирование;Teacher
+9;Федорова;Татьяна;Николаевна;tatiana.fedorova@mail.com;Активен;Физика;Teacher
